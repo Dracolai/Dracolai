@@ -6,7 +6,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="100%" alt="Antonin Valente — experimental nuclear physics and data analysis. Curved detector lines straighten, then get their names.">
+    <img src="assets/banner-dark.svg" width="100%" alt="Antonin Valente">
   </picture>
 </p>
 
